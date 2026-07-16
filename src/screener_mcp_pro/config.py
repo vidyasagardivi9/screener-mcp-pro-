@@ -25,6 +25,6 @@ def load_settings() -> Settings:
         request_delay_seconds=float(os.environ.get("SCREENER_REQUEST_DELAY_SECONDS", "1.5")),
         user_agent=os.environ.get(
             "SCREENER_USER_AGENT",
-            "screener-mcp-pro/0.1 (+https://github.com/vidyasagardivi9/screener-mcp-pro)",
+            "screener-mcp-pro/0.1 (+https://github.com/vidyasagardivi9/screener-mcp-pro-)",
         ),
     )

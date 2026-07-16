@@ -28,7 +28,7 @@ Not affiliated with screener.in or Yahoo Finance.
 ## Install
 
 ```bash
-claude mcp add screener-pro -- uvx --from git+https://github.com/vidyasagardivi9/screener-mcp-pro screener-mcp-pro
+claude mcp add screener-pro -- uvx --from git+https://github.com/vidyasagardivi9/screener-mcp-pro- screener-mcp-pro
 ```
 
 (Registered as `screener-pro` so it doesn't collide with any other `screener` MCP server you may already have.)
@@ -42,7 +42,7 @@ return real values instead of just the metric names, register with your own cred
 
 ```bash
 claude mcp add screener-pro -e SCREENER_USERNAME=you@example.com -e SCREENER_PASSWORD=your_password \
-  -- uvx --from git+https://github.com/vidyasagardivi9/screener-mcp-pro screener-mcp-pro
+  -- uvx --from git+https://github.com/vidyasagardivi9/screener-mcp-pro- screener-mcp-pro
 ```
 
 Credentials are read only from these environment variables, kept in an in-memory cookie jar for the process's
